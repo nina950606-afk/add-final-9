@@ -48,7 +48,7 @@ def post_listing(db_path, description, ask_fn):
         condition = DEFAULT_CONDITION
 
     new_id = repo.add_listing(db_path, description, title, category, condition, price)
-    return f"已刊登 {new_id} 號：{title}（{category}，{condition}，{price} 元）。"
+return f"已刊登 {new_id} 號：{title}（{category}，{condition}，{price} 元）。請於 7 天內與買家面交。"
 
 
 def search(db_path, category):
