@@ -9,6 +9,7 @@ from config import ALL_CATEGORIES, CATEGORIES, DB_PATH
 def build_demo(db_path, ask_fn):
     with gr.Blocks(title="AI 二手教科書交換平台") as demo:
         gr.Markdown("# AI 二手教科書交換平台")
+        gr.Markdown("使用說明：在「刊登二手書」用一句話描述要賣的書；在「查詢」選類別找書；在「標記已售出」輸入刊登編號。")
 
         with gr.Tab("刊登二手書"):
             desc = gr.Textbox(label="用一句話描述你要賣的書", placeholder="例如：微積分課本八成新，賣 300 元")
